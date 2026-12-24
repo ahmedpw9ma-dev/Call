@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">مسجل المكالمات</string>
+    <string name="accessibility_service_label">خدمة رصد مكالمات واتساب</string>
+    <string name="accessibility_service_desc">تُستخدم لاكتشاف بدء وانتهاء مكالمات واتساب لتشغيل التسجيل التلقائي بصمت.</string>
+    <string name="notification_listener_label">مستمع إشعارات المكالمات</string>
+    <string name="recording_channel_name">خدمة التسجيل الصامتة</string>
+</resources>

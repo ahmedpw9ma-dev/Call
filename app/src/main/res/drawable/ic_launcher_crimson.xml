@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background -->
+    <path android:fillColor="#0C080A" android:pathData="M0,0h108v108h-108z" />
+    <!-- Subtle outer ring / shield -->
+    <path
+        android:fillColor="#1C1014"
+        android:pathData="M54,14 L84,26 L84,54 C84,74 71,88 54,94 C37,88 24,74 24,54 L24,26 Z" />
+    <path
+        android:strokeColor="#DC2626"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,14 L84,26 L84,54 C84,74 71,88 54,94 C37,88 24,74 24,54 L24,26 Z" />
+    <!-- Microphone body -->
+    <path
+        android:fillColor="#F87171"
+        android:pathData="M54,30 C49.5,30 46,33.5 46,38 L46,54 C46,58.5 49.5,62 54,62 C58.5,62 62,58.5 62,54 L62,38 C62,33.5 58.5,30 54,30 Z" />
+    <!-- Microphone stand arc -->
+    <path
+        android:strokeColor="#DC2626"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M39,53 C39,62 45.7,69 54,69 C62.3,69 69,62 69,53" />
+    <path
+        android:strokeColor="#DC2626"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,69 L54,77 M46,77 L62,77" />
+    <!-- Sound waves -->
+    <path
+        android:strokeColor="#DC2626"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M33,44 L33,56 M75,44 L75,56" />
+</vector>
